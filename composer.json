@@ -35,6 +35,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "mugocontentclassmanager",
         "ezpublish-legacy-extension-name": "mugocontentclassmanager",
         "installer-name": "mugocontentclassmanager"
